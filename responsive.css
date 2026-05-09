@@ -1,0 +1,200 @@
+@media (max-width: 1384px) {
+    .container-fluid{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    
+    .contain{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .swiper-wrapper{
+        margin-top: 10px;
+        margin-bottom: 10px;
+         display: flex;
+        flex-direction: row;
+        overflow-x: scroll;
+    }
+   
+    .swiper-slide img{
+        width: 80px; /* Adjust image width for smaller screens */
+        height: auto; /* Maintain aspect ratio */
+    }
+    .cardMaster{
+        width: 100%;
+        margin: 10px;
+        align-items: start;
+        justify-content: center;
+    }
+    .b-box{
+        width: 100%;
+        height: auto;
+        margin: 10px;
+    }
+    .social{
+        margin-left: 0;
+        gap: 5px;
+    }
+    .akira{
+        width: 100px; /* Adjust width for smaller screens */
+    }
+    #logos{
+        width: 30px; /* Adjust logo size for smaller screens */
+        height: 30px;
+    }
+    #log{
+        font-size: 20px; /* Adjust font size for smaller screens */
+    }
+    #logn{
+        font-size: 30px; /* Adjust font size for smaller screens */
+    }
+  .carousel-control-prev{
+  border: 2px solid white;
+  width: 50px;
+  height: 30px;
+  position: absolute;
+  top: 250px; /* Use viewport height for responsive positioning */
+  left: 70vw; /* Use viewport width for responsive positioning */
+}
+  .carousel-control-next{
+  border: 2px solid white;
+  width: 50px;
+  height: 30px;
+  position: absolute;
+  top: 250px; /* Use viewport height for responsive positioning */
+  left: 85vw; /* Use viewport width for responsive positioning */
+}
+    .carousel-item .overlay {
+        height: 300px; /* Adjust height for smaller screens */
+    }
+    
+  
+    .carousel-item .overlay-2, .carousel-item .overlay-3 {
+        height: 300px; /* Adjust height for smaller screens */
+    }
+    #car-img {
+        height: 300px; /* Adjust image height for smaller screens */
+    }
+    .carousel-item .post img {
+        height: 150px; /* Adjust poster image height for smaller screens */
+    }
+  .carousel-item .post h5 {
+        font-size: 16px; /* Adjust title font size for smaller screens */
+  }
+
+    .carousel-caption {
+        margin: 10px; /* Reduce margin for smaller screens */
+          position: absolute;
+  left: 0; /* Align to the left */
+  right: auto; /* Remove automatic right alignment */
+  text-align: left; /* Align text to the left */
+  display: flex;
+  gap: 10px; /* Add gap between elements */
+  
+    }
+   .details {
+        display: flex;
+        flex-direction: column;
+        gap: 5px; /* Add gap between title and overview */
+        justify-content: center;
+        
+    }
+  
+    .details h1 {
+        font-size: 20px; /* Adjust title font size for smaller screens */
+    }
+    .details p {
+        font-size: 14px; /* Adjust overview font size for smaller screens */
+    }
+    .details .btn{
+        font-size: 14px; /* Adjust button font size for smaller screens */
+        padding: 5px 10px; /* Adjust padding for smaller screens */
+        width: 100px;
+        height: 40px;
+    }
+
+}
+    
+   @media (max-width: 390px) {
+    .post img{
+        height: 60px;
+    }
+     .details h1 {
+        font-size: 15px; /* Adjust title font size for smaller screens */
+    }
+    .details p {
+        font-size: 10px; /* Adjust overview font size for smaller screens */
+    }
+    .details .btn{
+        font-size: 10px; /* Adjust button font size for smaller screens */
+        padding: 5px 10px; /* Adjust padding for smaller screens */
+        width: 80px;
+        height: 25px;
+    }
+    }
+
+
+
+@media (max-width: 600px) {
+    .container-fluid{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    .social{
+        margin-left: 0;
+        gap: 5px;
+    }
+    .akira{
+        width: 100px; /* Adjust width for smaller screens */
+    }
+    #logos{
+        width: 30px; /* Adjust logo size for smaller screens */
+        height: 30px;
+    }
+    #log{
+        font-size: 20px; /* Adjust font size for smaller screens */
+    }
+    #logn{
+        font-size: 30px; /* Adjust font size for smaller screens */
+    }
+  .carousel-control-prev{
+  border: 2px solid white;
+  width: 50px;
+  height: 30px;
+  position: absolute;
+  top: 250px; /* Use viewport height for responsive positioning */
+  left: 70vw; /* Use viewport width for responsive positioning */
+}
+  .carousel-control-next{
+  border: 2px solid white;
+  width: 50px;
+  height: 30px;
+  position: absolute;
+  top: 250px; /* Use viewport height for responsive positioning */
+  left: 85vw; /* Use viewport width for responsive positioning */
+}
+    .carousel-item .overlay {
+        height: 300px; /* Adjust height for smaller screens */
+    }
+    
+    .carousel-caption {
+        margin-left: 5px; /* Reduce margin for smaller screens */
+        font-size: 14px; /* Adjust font size for better readability */
+    }
+    
+    .carousel-item .overlay-2, .carousel-item .overlay-3 {
+        height: 300px; /* Adjust height for smaller screens */
+    }
+    #car-img {
+        height: 300px; /* Adjust image height for smaller screens */
+    }
+    .carousel-item .post img {
+        height: 150px; /* Adjust poster image height for smaller screens */
+    }
+  .carousel-item .post h5 {
+        font-size: 16px; /* Adjust title font size for smaller screens */
+  }}

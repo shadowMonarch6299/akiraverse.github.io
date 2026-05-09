@@ -1,0 +1,293 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: black;
+}
+.player {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+  height: 0;
+}
+.player iframe{
+  position: absolute;
+  top: 100px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.mov-det{
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000; /* Higher than overlay and carousel caption */
+  text-decoration: solid;
+  font-weight: bold;
+ 
+}
+#navbarNav{
+  display: flex; gap: 10px; align-items: center;
+}
+.carousel-item {
+  position: relative;
+}
+ #car-img{
+  width: 100%;
+   height:500px;
+ }
+.carousel-item .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 500px;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgb(0, 0, 0));/* Faded effect */
+  z-index: 1; /* Ensure the overlay is above the image */
+}
+
+.carousel-caption {
+  position: absolute;
+  margin-left: 10px;
+  left: 0; /* Align to the left */
+  right: auto; /* Remove automatic right alignment */
+  text-align: left; /* Align text to the left */
+  
+}
+
+.post img{
+          height: 200px; /* Adjust poster image height for smaller screens */        
+    }
+
+.carousel-control-prev{
+  border: 2px solid white;
+  width: 70px;
+  height: 50px;
+  position: absolute;
+  top: 400px;
+  left: 1200px;
+}
+.carousel-control-next{
+  border: 2px solid white;
+  width: 70px;
+  height: 50px;
+  position: absolute;
+  top: 400px;
+  left: 1300px;
+}
+.carousel-item .overlay-2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 500px;
+  background: linear-gradient(to left, rgba(0, 0, 0, 0), rgb(0, 0, 0)); 
+  z-index: 1; /* Ensure the overlay is above the image */
+}
+.carousel-item .overlay-3 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 500px;
+  background: linear-gradient(to top, rgb(0, 0, 0), rgba(0, 0, 0, 0));/* Faded effect */
+  z-index: 1; /* Ensure the overlay is above the image */
+}
+.card-group{
+  display: flex;
+  gap: 15px;
+  margin: 20px;
+}
+.h{
+  margin: 20px;
+  color: white;
+}
+#trend{
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: rgb(0, 0, 0);
+  margin: 0;
+}
+.card-master{
+ width: 150px;
+ cursor: pointer;
+}
+.card-master:hover{
+  border: 2px solid  rgb(17, 81, 231);
+}
+.cardMaster{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  width: 70%;
+  margin: 20px;
+}
+.social{
+  margin-left: 15px;
+   display: flex; 
+   gap: 10px;
+}
+#log{
+  font-size: 25px;
+}
+#logn{
+  font-size: 35px;
+}
+.akira{
+  width: 220px;
+}
+#name{
+  color: white;
+  margin: 0;
+}
+.box{
+  border: 1px solid white;
+}
+.box ul li{
+  background-color: rgb(17, 81, 231);
+  color: white;
+}
+.contain{
+  display: flex;
+  gap: 5px;
+}
+.b-box{
+  width: 25%;
+  height: auto;
+  margin: 20px;
+}
+.card:hover{
+  border: 2px solid  rgb(17, 81, 231);
+}
+
+.swiper-wrapper{
+  display: flex;
+  gap: 10px;
+  list-style-type: none;
+}
+
+.card-wrapper{
+  margin: 5px;
+  display: flex;
+    justify-content: center;
+    display: flex;
+}
+
+.card{
+  cursor: pointer;
+}
+.card-img-top{
+  width: 120px;
+}
+.list-group-item{
+  cursor: pointer;
+}
+.list-group-item:hover{
+  border: 1px solid white;
+}
+.header {
+  transition: background-color 0.3s;
+}
+
+#name{
+  font-size: 15px;
+  padding-top: 10px;
+}
+#row{
+  padding: 0;
+}
+.c-buttons{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+}
+#c-btn{
+  width: 250px;
+  height: 50px;
+}
+#c-btn:hover{
+  background-color: rgb(17, 81, 231);
+  color: white;
+  border: 1px solid white;
+  transition: 0.5s;
+}
+
+.det1{
+  display: flex;
+  gap: 10px;
+  margin: 10px;
+}
+.tit{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+}
+.tit2{
+  display: flex;
+  gap: 10px;
+}
+.contain2{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: center;
+}
+.cards-master{
+  width: 150px;
+  cursor: pointer;
+ }
+ .cards-master:hover{
+   border: 2px solid  rgb(17, 81, 231);
+ }
+ #logos{
+  cursor: pointer;
+ }
+ .area{
+  display: flex;
+  justify-content: center;
+ }
+ .searchBox{
+  display: flex;
+  position: absolute;
+   top: 100px;
+  z-index: 1000;
+  width: 1000px;
+  height: 800px;
+  align-items: center;
+  flex-direction: column;
+  border: 2px solid white;
+  background-color: rgba(255, 255, 255, 0);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+ }
+input{
+     background-color: white;
+     border: 2px solid rgb(0, 0, 0);
+     border-radius: 5px;
+     width: 500px;
+     height: 50px;
+ }

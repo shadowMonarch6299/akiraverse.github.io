@@ -1,0 +1,128 @@
+<html>
+  <head>
+    <title>Akira Verse - Search Anime</title>
+    <link rel="stylesheet" href="search.css">
+     <link rel="stylesheet" href="search-res.css">
+  </head>
+  <body>
+        <main>
+            <div class="container">
+                <div class="search-anime">  
+                        <input autocomplete="off" type="text"  placeholder="What are you looking for.. ?" id="keywords" name="keywords"> <p></p>
+                        <div type="button" id="searchBtn" class="btn"><p>Search</p></div> <br>
+                    </div>
+                        <div id="movie-data"></div>
+                    </div>
+                   <footer class="foot">
+                    <p><b>Copyright &copy; 2024-25 Owned by <a href="http://htedits6299.epizy.com/?i=2" target="_blank"
+                        style="color: rgb(255, 255, 255); "></a></b></p>
+            <img src="akiraverse.png" height="80px">
+                   </footer>
+
+    <script>
+
+        const options = {
+  method: 'GET',
+  headers: {
+    accept: 'application/json',
+    Authorization: 'Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIxODhlNDQ0NmMzYWNkNjY0MDM4MzZlZmQ5NGI1YTdhNiIsIm5iZiI6MTcxODgwNjA3Ni4wOTIsInN1YiI6IjY2NzJlNjNjZDlkM2Q3ODVjMGEzYTBhYyIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.lo_HRIprlw5D8Z0nAqfRx7JJZWlPXqfmyOuTa4liXLk'
+  }
+};
+           
+             const API_URL = 'https://api.themoviedb.org/3/search';
+        const resultsDiv = document.getElementById('movie-data');
+        const searchInput = document.getElementById('keywords');
+
+        // Function to perform search or clear
+        const performSearchOrClear = () => {
+            const movieName = searchInput.value;
+
+            if (movieName) {
+                // Clear previous results before fetching new data
+                resultsDiv.innerHTML = '';
+
+                fetch(`${API_URL}/multi?query=${movieName}&include_adult=false&language=en-US&page=1`, options)
+                    .then(response => response.json())
+                    .then(data => {
+                        console.log(data);
+                        // Check if there are results
+                        if (data.results && data.results.length > 0) {
+                            data.results.forEach(item => {
+     const id = item.id;
+     const media = item.media_type;
+    const poster = item.poster_path;
+    const title = item.title || item.name;
+    const cards = document.createElement('div');
+ const animeDataDiv = document.createElement('div');
+      animeDataDiv.className = 'card'
+
+  const basePath = `?id=`+id+`&type=`+media+`` // Define your base path here
+  const fileName = `movi.html`; // Customize the file name as needed
+  const link = `${fileName}${basePath}`;
+  
+
+
+     animeDataDiv.innerHTML = `
+            <a id ="dataLink" href="${link}"><div class ="image"><img src="https://image.tmdb.org/t/p/original${poster}"></div><div class="title"><p>${title}</p></div></a>
+            `; // Adjust based on your data structure
+                                resultsDiv.appendChild(animeDataDiv);
+                            });
+                        } else {
+                            resultsDiv.textContent = 'No results found.';
+                        }
+                    })
+                    .catch(error => console.error('Error fetching data:', error));
+            } else {
+                // If no query, clear results and input
+                resultsDiv.innerHTML = ''; // Remove displayed data
+                document.getElementById('searchInput').value = ''; // Clear input
+            }
+            
+        };
+
+         
+
+        // Add keydown event to the input for Enter key
+        searchInput.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter') {
+                performSearchOrClear();
+            }
+        });
+
+
+
+     /*   const API_URL = 'https://api.jikan.moe/v4';
+      function getAnimeData() {
+        let animeName = document.getElementById('anime-name').value;
+        fetch(`${API_URL}/anime?q=${animeName}&type=tv&type=movie`)
+          .then(response => response.json())
+          .then(data => {
+            const list = data.data;
+           list.map((item) => {
+    const name = item.title;
+    const poster = item.images.jpg.image_url;
+    const movie = `<div class="card"><div class ="image"><img src="${poster}"></div><div class="title"><p>${name}</p></div></div>`
+    document.querySelector('#anime-data').innerHTML += movie;
+  })
+    });
+    }
+    // padding: 20px 40px;  margin: 25px 10px;
+
+    
+     data.data.forEach(item => {
+      const anime = item;
+      const imageUrl = item.images.jpg.image_url;
+      const animeDataDiv = document.createElement('div');
+      animeDataDiv.className = 'card'
+      animeDataDiv.innerHTML = `
+            <div class ="image"><img src="${imageUrl}"></div><div class="title"><p>${anime.title}</p></div>
+            `;
+    
+      document.getElementById('anime-data').appendChild(animeDataDiv);
+      })
+    */
+    
+    </script>
+    
+  </body>
+</html>

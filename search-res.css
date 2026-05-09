@@ -1,0 +1,9 @@
+@media (max-width: 1384px) {
+    .title {
+    font-size: 10px;
+}
+#movie-data{
+    display: flex;
+    flex-wrap: wrap;
+}
+}
