@@ -43,12 +43,12 @@ const urlParams = new URLSearchParams(window.location.search);
        if(type == "tv"){
          player.innerHTML = `
                   
-          <iframe  src="https://vidsrc-embed.ru/embed/${type}/${id}" scrolling="no"  frameborder="0" allowfullscreen></iframe>
+          <iframe  src="https://vidsrc.ru/${type}/${id}" scrolling="no"  frameborder="0" allowfullscreen></iframe>
       `;
        } else{
             player.innerHTML = `
                   
-          <iframe  src="https://vidsrc-embed.ru/embed/${type}/${id}" scrolling="no"  frameborder="0" allowfullscreen></iframe>
+          <iframe  src="https://vidsrc.ru/${type}/${id}" scrolling="no"  frameborder="0" allowfullscreen></iframe>
       `;
        }
 
